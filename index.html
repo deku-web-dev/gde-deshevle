@@ -54,10 +54,10 @@
   </div>
   <script>
     function cmp() {
-      const rawA = document.getElementByld('a').value;
-      const rawB = document.getElementByld('b').value;
-      if(rawA ==="||rawB ==="){
-        document.getElementByld('out').textContent = 'Введите обе цены';
+      const rawA = document.getElementById('a').value;
+      const rawB = document.getElementById('b').value;
+      if(!rawA || !rawB){
+        document.getElementById('out').textContent = 'Введите обе цены';
         return;
        }
       const a = +document.getElementById('a').value;
